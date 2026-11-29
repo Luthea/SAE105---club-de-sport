@@ -11,7 +11,7 @@ docs/build/
 html/*png
 html/*html
 #à retirer si Tremblais ou un autre prof veut voir la page finale directement 
-sur github
+#sur github
 
 .pytest_cache/
 # ca note les tests qui ont echoue, mais c du local
