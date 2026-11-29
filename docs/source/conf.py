@@ -8,7 +8,8 @@
 
 project = 'Lumache'
 copyright = '2026, Graziella'
-author = 'Graziella'
+author = 'Matheo Malabeux'
+author = 'Pele Marcus'
 release = '0.1'
 
 # -- General configuration ---------------------------------------------------
