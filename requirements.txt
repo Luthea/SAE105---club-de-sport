@@ -1,31 +1,38 @@
-==============================================================================
+#==============================================================================
+#
+#
+# ***  *     *   * ****     ****  *****     **** ****   ***  ****  ***** 
+#*     *     *   * *   *    *   * *        *     *   * *   * *   *   *   
+#*     *     *   * ****     *   * ****      ***  ****  *   * ****    *   
+#*     *     *   * *   *    *   * *            * *     *   * *  *    *   
+# ***  *****  ***  ****     ****  *****    ****  *      ***  *   *   *   
+#
+#
+#
+#==============================================================================
+#
+#---------------------- Nom du projet : Club de sport -----------------------
+#|                                                                          |
+#|   Version de Python utilisee : Python 3.8 ou superieur (> 3.7)	    |
+#|									    |
+#|   Installation des dependances : pip install -r requirements.txt	    |
+#|	   								    |
+#|   Lecture du fichier Excel (.xls) : xlrd>=2.0 			    |
+#|			 						    |
+#| 		  							    |
+#|   Generation des graphiques (export au format .png) : matplotlib>= 3.7   |
+#|									    |
+#|   Documentation au format reStructuredText : Sphinx>=7.0 		    |
+#|              							    |
+#------------------------- Version projet : 0.1 -----------------------------
+#
+#
+#==============================================================================
 
-
- ***  *     *   * ****     ****  *****     **** ****   ***  ****  ***** 
-*     *     *   * *   *    *   * *        *     *   * *   * *   *   *   
-*     *     *   * ****     *   * ****      ***  ****  *   * ****    *   
-*     *     *   * *   *    *   * *            * *     *   * *  *    *   
- ***  *****  ***  ****     ****  *****    ****  *      ***  *   *   *   
-
-
-
-==============================================================================
-
----------------------- Nom du projet : Club de sport -----------------------
-|                                                                          |
-|   Version de Python utilisee : Python 3.8 ou superieur (> 3.7)	   |
-|									   |
-|   Installation des dependances : pip install -r requirements.txt	   |
-|	   								   |
-|   Lecture du fichier Excel (.xls) : xlrd==2.0.1 			   |
-|			 						   |
-|   Traitement des donnees pandas==2.0.3 numpy==1.24.4 			   |
-| 		  							   |
-|   Generation des graphiques (export au format .png) : matplotlib==3.7.5  |
-|									   |
-|   Documentation au format reStructuredText : Sphinx==7.1.2 		   |
-|              								   |
-------------------------- Version projet : 0.1 ------------------------------
-
-
-==============================================================================
+# Version de Python : >= 3.9 (utilisation de zoneinfo / datetime)
+# Installation : pip install -r requirements.txt
+openpyxl>=3.1
+xlrd>=2.0
+matplotlib>=3.7
+sphinx>=7.0
+pytest>=7.0

@@ -1,0 +1,24 @@
+__pycache__/
+*py[cod]
+
+venv/
+.venv/
+
+.vscode/
+
+docs/build/
+
+html/*png
+html/*html
+#à retirer si Tremblais ou un autre prof veut voir la page finale directement 
+sur github
+
+.pytest_cache/
+# ca note les tests qui ont echoue, mais c du local
+
+Thumbs.db
+desktop.ini
+# c les miniatures, images et autres, ca a rien a voir avec le projet, donc on supp
+
+#faudrait qu'on mette un truc pour excel mais chai pas quoi mettre
+
