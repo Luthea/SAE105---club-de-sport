@@ -6,7 +6,7 @@ import openpyxl
 #------------------------------------
 
 
-workbook = openpyxl.load_workbook('inscription_c0d1ngup (2).xlsx', data_only = True)
+workbook = openpyxl.load_workbook('fichier-excel-club-de-sport.xls', data_only = True)
 titres_onglets = workbook.sheetnames
 onglet1 = workbook[titres_onglets[0]]
 #Liste des lignes
