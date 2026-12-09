@@ -7,7 +7,7 @@ import openpyxl
 
 
 
-workbook = openpyxl.load_workbook('C:/Users/Carameea/Documents/SAE105---club-de-sport/data/fichier-excel-club-de-sport.xlsx', data_only = True)
+workbook = openpyxl.load_workbook('C:/Users/Carameea/Documents/SAE105---club-de-sport/data/Tableau.xlsx', data_only = True)
 titres_onglets = workbook.sheetnames
 onglet1 = workbook[titres_onglets[0]]
 #Liste des lignes
@@ -27,7 +27,6 @@ for ligne in lignes[1:]:
     if any(v is not None for v in ligne):
         donees.append(ligne)
 
-
 #------------------------------------
 #Fonction pour les effectifs de l'aneee
 #------------------------------------
@@ -35,6 +34,7 @@ for ligne in lignes[1:]:
 def compter(num_colonne):
     effectif = {}
     for ligne in donees:
+        valeur = ligne[num_colonne]
         if valeur is not None:
             if valeur in effectif:
                 effectif[valeur] += 1
