@@ -6,7 +6,8 @@ from pathlib import Path
 # Lecture du fichier excel
 #------------------------------------
 DOSSIER = Path(__file__).parent
-workbook = openpyxl.load_workbook(DOSSIER / 'data' / 'Tableau.xlsx', data_only=True)
+FICHIER = DOSSIER.parent / 'data' / 'Tableau.xlsx'
+workbook = openpyxl.load_workbook(FICHIER, data_only=True)
 titres_onglets = workbook.sheetnames
 onglet1 = workbook[titres_onglets[0]]
 #Liste des lignes
