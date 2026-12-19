@@ -1,10 +1,12 @@
 import openpyxl
+from pathlib import Path
 
 
 #------------------------------------
 # Lecture du fichier excel
 #------------------------------------
-workbook = openpyxl.load_workbook('C:/Users/Carameea/Documents/SAE105---club-de-sport/data/Tableau.xlsx', data_only = True)
+DOSSIER = Path(__file__).parent
+workbook = openpyxl.load_workbook(DOSSIER / 'data' / 'Tableau.xlsx', data_only=True)
 titres_onglets = workbook.sheetnames
 onglet1 = workbook[titres_onglets[0]]
 #Liste des lignes
