@@ -1,5 +1,5 @@
 from lire_le_fichier import donees, lignes
-
+# Compte le nombre d'occurences de chaque valeur dans la colonne indiquee par num_colonne
 def compter(num_colonne):
     effectif = {}
     for ligne in donees:
