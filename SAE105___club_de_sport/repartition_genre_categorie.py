@@ -22,26 +22,25 @@ for ligne in donees:
         naissance = ligne[COL_NAISSANCE]
         genre = ligne[COL_GENRE]
         if naissance is not None and genre is not None:
-              age = 2022 - naissance.year
+              age = 2023 - naissance.year
               cat = categories(age)
               effectif[cat][genre] += 1
 print(effectif)
 
-fig, axes = plt.subplots(1, 3, figsize=(14, 5)) 
-fig.suptitle('Répartition femmes / hommes par catégorie')
+cats = list(effectif.keys())
+femmes = [effectif[c]['Madame'] for c in cats]
+hommes = [effectif[c]['Monsieur'] for c in cats]
+x = range(len(cats))
 
-colors = ['hotpink', 'royalblue']
-
-for ax, cat in zip(axes, effectif):
-    labels = list(effectif[cat].keys())  
-    valeurs = list(effectif[cat].values())
-    total = sum(valeurs)
-
-    ax.pie(valeurs, labels=labels, colors=colors,
-           autopct='%1.1f%%', shadow=True, startangle=90)
-    ax.set_title(f'{cat} ({total} adhérents)')
-
+fig, axes = plt.subplots(figsize=(9, 5))
+axes.bar([i - 0.2 for i in x], femmes, 0.4, label='Femmes', color='hotpink')
+axes.bar([i + 0.2 for i in x], hommes, 0.4, label='Hommes', color='royalblue')
+axes.set_xticks(list(x))
+axes.set_xticklabels(cats)
+axes.set_ylabel("Nombre d'adhérents")
+axes.set_title('Répartition femmes / hommes par catégorie')
+axes.legend()
 plt.tight_layout()
 plt.savefig('Repartition-genre-categorie.png')
-plt.show()
+plt.close()
 

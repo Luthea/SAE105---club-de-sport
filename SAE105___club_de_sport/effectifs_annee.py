@@ -11,3 +11,4 @@ def compter(num_colonne):
                 effectif[valeur] = 1
     return effectif
 
+print("Effectif de l'année :", len(donees))

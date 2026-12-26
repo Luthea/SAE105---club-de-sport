@@ -1,5 +1,8 @@
-from repartition_classement import ORDRE, COL_DERNIER, COL_MEILLEUR
+from repartition_classement import ORDRE, COL_DERNIER, COL_MEILLEUR, compter
 import matplotlib.pyplot as plt
+
+effectif_dernier = compter(COL_DERNIER)
+effectif_meilleur = compter(COL_MEILLEUR)
 
 
 def tracer_histogramme(effectif, titre, nom_fichier):
@@ -15,8 +18,8 @@ def tracer_histogramme(effectif, titre, nom_fichier):
     axes.tick_params(axis='x', rotation=45)
     plt.tight_layout()
     plt.savefig(nom_fichier)
-    plt.show()
+    plt.close()
 
-tracer_histogramme(COL_DERNIER, 'Histogramme du dernier classement', 'Histo-dernier.png')
-tracer_histogramme(COL_MEILLEUR, 'Histogramme du meilleur classement', 'Histo-meilleur.png')
-
+print(effectif_dernier)
+tracer_histogramme(effectif_dernier, 'Histogramme du dernier classement', 'Histo-dernier.png')
+tracer_histogramme(effectif_meilleur, 'Histogramme du meilleur classement', 'Histo-meilleur.png')

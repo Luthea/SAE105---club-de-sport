@@ -17,7 +17,7 @@ for ligne in donees:
     valeur = ligne[COL_NAISSANCE]
     if valeur is not None:
         annee = valeur.year
-        age = 2022 - annee
+        age = 2023 - annee
         effectif[categories(age)] += 1
 print(effectif)
 
@@ -29,11 +29,10 @@ nb_etudiants = list(effectif.values())
 colors = ['blue', 'red', 'yellowgreen']
 relief = True
 
-plt.pie(nb_etudiants, labels=labels, colors=colors,
-    autopct='%1.1f%%', shadow=relief, startangle=90)
-
-#positionne la legende au mieux
+plt.pie(nb_etudiants, colors=colors, autopct='%1.1f%%', shadow=relief, startangle=90)
+axes.legend(labels, loc='center left', bbox_to_anchor=(1, 0.5))
+plt.tight_layout()
 axes.legend(loc='best')
 
-plt.savefig('Effectifs-par-categories.png')
-plt.show()
+plt.savefig('Effectifs_par_categories.png')
+plt.close()
