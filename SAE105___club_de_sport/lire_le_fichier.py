@@ -25,7 +25,7 @@ for column in onglet1.columns:
 #Fonction pour retirer les lignes vides 
 donees = []
 for ligne in lignes[2:]:
-    if any(v is not None for v in ligne):
+    if ligne[3] is not None:
         donees.append(ligne)
 
 #ferme le fichier excel

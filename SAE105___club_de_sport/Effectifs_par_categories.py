@@ -37,7 +37,7 @@ relief = True
 plt.pie(nb_etudiants, colors=colors, autopct='%1.1f%%', shadow=relief, startangle=90)
 axes.legend(labels, loc='center left', bbox_to_anchor=(1, 0.5))
 plt.tight_layout()
-axes.legend(loc='best')
+
 
 plt.savefig('Effectifs_par_categories.png')
 plt.close()
